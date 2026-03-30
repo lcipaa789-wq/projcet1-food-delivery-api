@@ -7,6 +7,15 @@ const app = express();
 app.use(logger("dev"));
 app.use(express.json());
 
+const usersRouter = require("./routes/user/users-router");
+app.use("/api/v1/users", usersRouter);
+const menusRouter = require("./routes/menu/menus-router");
+app.use("/api/v1/menus", menusRouter);
+const ordersRouter = require("./routes/order/orders-router");
+app.use("/api/v1/orders", ordersRouter);
+const restaurantsRouter = require("./routes/restaurant/restaurants-router");
+app.use("/api/v1/restaurants", restaurantsRouter);
+
 const PORT = 3000;
 
 app.listen(PORT, () => {
