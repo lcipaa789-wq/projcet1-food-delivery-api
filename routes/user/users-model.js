@@ -6,6 +6,10 @@ const userSchema = new mongoose.Schema(
       unique: true,
       required: true,
     },
+    adress: {
+      type: String,
+      required: true,
+    },
     email: {
       type: String,
       unique: true,

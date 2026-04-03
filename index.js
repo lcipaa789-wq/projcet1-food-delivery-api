@@ -15,6 +15,8 @@ const ordersRouter = require("./routes/order/orders-router");
 app.use("/api/v1/orders", ordersRouter);
 const restaurantsRouter = require("./routes/restaurant/restaurants-router");
 app.use("/api/v1/restaurants", restaurantsRouter);
+const reviewsRouter = require("./routes/reviews/reviews-router");
+app.use("/api/v1/reviews", reviewsRouter);
 
 const PORT = 3000;
 

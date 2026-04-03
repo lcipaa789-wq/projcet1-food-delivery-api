@@ -1,5 +1,4 @@
 const User = require("./users-model");
-const Order = require("../order/orders-model");
 
 const createUser = async (userData) => {
   try {
@@ -52,4 +51,10 @@ const deleteUser = async (userId) => {
   }
 };
 
-module.exports = { createUser, getAllUsers };
+module.exports = {
+  createUser,
+  getAllUsers,
+  getUserById,
+  updateUser,
+  deleteUser,
+};
